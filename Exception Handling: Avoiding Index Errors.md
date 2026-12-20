@@ -11,8 +11,12 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-Add code here
+<img width="506" height="205" alt="image" src="https://github.com/user-attachments/assets/e8eb2fcc-d275-4f55-94b1-52e0acbbcd8f" />
 
-## Output
 
-## Result
+## Output:
+<img width="427" height="57" alt="image" src="https://github.com/user-attachments/assets/3745bf2a-b0d1-4be0-8d5a-aebbd9d510c3" />
+
+
+## Result:
+Thus, the Python program to handle an IndexError when accessing an element beyond the range of a list using a try-except block was written and executed successfully.
