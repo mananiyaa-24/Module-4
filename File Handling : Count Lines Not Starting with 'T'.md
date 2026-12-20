@@ -12,8 +12,11 @@ To write a Python program that counts the number of lines in a text file `story.
 4. After processing all lines, print the `count` value, which represents the number of lines that do not start with `'T'`.
 
 ## 🧾 Program
-Add code here
+<img width="706" height="250" alt="image" src="https://github.com/user-attachments/assets/22964fd5-238e-4639-8bce-6c29726e1c73" />
+
 
 ## Output
+<img width="311" height="155" alt="image" src="https://github.com/user-attachments/assets/b352b163-9598-4909-a438-da2599a4f41b" />
 
-## Result
+## Result:
+Thus, the Python program to count the number of lines in the file story.txt that do not start with the alphabet 'T' was written and executed successfully.
